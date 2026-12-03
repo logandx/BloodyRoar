@@ -124,7 +124,7 @@ Allows you to play the h4m movies contained in the game.
 0400ad14 4804207d
 ```
 
-![Training Mode Pause](/training_mode_pause.PNG?raw=true "Training Mode Pause")
+![Training Mode Pause](/training_mode_pause.png?raw=true "Training Mode Pause")
 
 #### Battle Mode Pause
 
@@ -133,7 +133,7 @@ Allows you to play the h4m movies contained in the game.
 0400ad14 480419d1
 ```
 
-![Battle Mode Pause](/battle_mode_pause.PNG?raw=true "Battle Mode Pause")
+![Battle Mode Pause](/battle_mode_pause.png?raw=true "Battle Mode Pause")
 
 #### No Menu Pause
 
@@ -142,4 +142,4 @@ Allows you to play the h4m movies contained in the game.
 0400ad14 60000000
 ```
 
-![No Menu Pause](/no_menu_pause.PNG?raw=true "No Menu Pause")
+![No Menu Pause](/no_menu_pause.png?raw=true "No Menu Pause")
